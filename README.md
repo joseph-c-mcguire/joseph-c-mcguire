@@ -1,35 +1,65 @@
-# Hi there, I'm Joseph C. McGuire! 👋
+# Hi, I’m Joseph McGuire 👋
 
-Welcome to my GitHub profile! I’m currently a freelance software developer, working on various projects in finance, data automation, backtesting, and more. I also dabble in full-stack web applications and data visualization tools. Below is a quick snapshot of what I’m working on:
+I’m a **Python backend engineer & applied ML developer** building production systems around
+LLM agents, data pipelines, and high-throughput APIs.
 
-- 📊 Data Visualization  
-  - Building tools for scikit-learn models and exploring predictive capabilities.  
-  - Example: [titanic_app](https://github.com/joseph-c-mcguire/titanic_app)
+I’ve led and shipped systems across **finance, energy, and scientific computing**, often owning the full lifecycle:
+architecture → implementation → deployment → iteration.
 
-- 🌐 Full-Stack Applications  
-  - Deploying React frontends with Flask/Python backends for predictive maintenance, among other use cases.  
-  - Repos: [webapp-example-frontend](https://github.com/joseph-c-mcguire/webapp-example-frontend), [webapp-example-backend](https://github.com/joseph-c-mcguire/webapp-example-backend)
+- 🔭 Current focus: FastAPI, LangGraph agents, async + worker systems, cloud deployment
+- 🧠 Background: applied mathematics, physics, time-series modeling
+- 🤝 Open to: freelance, consulting, and mission-driven full-time roles
 
-- ⚙️ Automation Libraries  
-  - Tools for everyday tasks and quick prototyping.  
-  - Examples: [desktop-reminders](https://github.com/joseph-c-mcguire/desktop-reminders), [selenium-v-requests-comparison](https://github.com/joseph-c-mcguire/selenium-v-requests-comparison), [selenium-bot-automation](https://github.com/joseph-c-mcguire/selenium-bot-automation)
+**Links**
+- 🌐 Website: https://joseph-c-mcguire.github.io  
+- 👔 LinkedIn: https://www.linkedin.com/in/joseph-c-mcg/  
+- 💼 Upwork: https://upwork.com/freelancers/josephcmcg  
 
-- 🏠 Personal Website  
-  - Built with GitHub Pages, Jekyll, and Ruby on Rails.  
-  - Repo: [joseph-c-mcguire](https://github.com/joseph-c-mcguire/joseph-c-mcguire)
+---
 
-- 🌱 I’m also learning more about serverless architectures and cloud deployment strategies.  
-- 💬 Feel free to reach out if you’d like to discuss best practices, performance optimization, or anything tech-related.  
-- 🌐 Personal Website: [joseph-c-mcguire.github.io](https://joseph-c-mcguire.github.io)  
-- 👔 LinkedIn: [linkedin.com/in/joseph-c-mcg/](https://www.linkedin.com/in/joseph-c-mcg/)
+## Featured Work
 
-## Data Visualization
+### 🧠 LLM Agents & Applied AI
+- **Font Generation Agent (SaaS)**  
+  Production LLM agent built with LangGraph + LangSmith for custom font generation.  
+  Includes orchestration, storage, analytics, and API access.  
+  → Demoed at Vercel’s 2025 AI Accelerator.
+
+- **Trading Strategy Optimization Agent**  
+  LLM-assisted strategy generation + optimization with exports to Python and MetaTrader (MT4/5).  
+  FastAPI backend, PostgreSQL storage, high-throughput backtesting.
+
+---
+
+### 📈 Data Pipelines & Backends
+- **ERCOT Energy Market Pipeline**  
+  25 years of energy market data ingested via REST APIs with rate-limiting, normalization, and daily updates.  
+  Built for downstream financial and risk analysis.  
+  Repo: https://github.com/joseph-c-mcguire/ercot-project
+
+- **Predictive Maintenance System (Full-Stack Prototype)**  
+  Decision-tree based ML system with EDA, inference, interpretability, and evaluation.  
+  React frontend + Python backend.
+
+---
+
+### 🧪 Research & Scientific Systems
+- **DARPA SCEPTER (AIMdyn)**  
+  High-dimensional time-series modeling using Koopman operators.  
+  Led end-to-end pipeline design, PyTorch training frameworks, and MLOps workflows.  
+  Promoted to Principal Investigator and technical lead.
+
+---
+
+## Tech I Use
+**Python**, FastAPI, PostgreSQL, Docker, AWS, LangChain/LangGraph, PyTorch  
+Async systems, worker queues, API design, data modeling, CI/CD
+
+---
+
+## GitHub Activity
 
 [![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joseph-c-mcguire&theme=github_dark)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![Commits by Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=joseph-c-mcguire&theme=github_dark)](https://github.com/vn7n24fzkq/github-profile-summary-cards)  
-[![Repositories by Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joseph-c-mcguire&theme=github_dark)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=joseph-c-mcguire&theme=github_dark&utcOffset=8)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-
-### Activity Graph
+[![Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=joseph-c-mcguire&theme=github_dark)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=joseph-c-mcguire&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
