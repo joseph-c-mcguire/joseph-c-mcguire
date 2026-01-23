@@ -11,9 +11,10 @@ architecture → implementation → deployment → iteration.
 - 🤝 Open to: freelance, consulting, and mission-driven full-time roles
 
 **Links**
-- 🌐 Website: https://joseph-c-mcguire.github.io  
-- 👔 LinkedIn: https://www.linkedin.com/in/joseph-c-mcg/  
-- 💼 Upwork: https://upwork.com/freelancers/josephcmcg  
+- 🌐 [Website](https://www.josephcmcg.com)
+- ☕ [Buy Me a Coffee](https://buymeacoffee.com/josephcmcg)
+- 👔 [LinkedIn](https://www.linkedin.com/in/joseph-c-mcg/)  
+- 💼 [Upwork](https://upwork.com/freelancers/josephcmcg)
 
 ---
 
@@ -52,8 +53,7 @@ architecture → implementation → deployment → iteration.
 ---
 
 ## Tech I Use
-**Python**, FastAPI, PostgreSQL, Docker, AWS, LangChain/LangGraph, PyTorch  
-Async systems, worker queues, API design, data modeling, CI/CD
+**Python**, FastAPI, PostgreSQL, Docker, AWS, LangChain/LangGraph, PyTorch, Pandas, Spark, Celery, Redis, Supabase, Playwright, Typescript
 
 ---
 
