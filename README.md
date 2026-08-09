@@ -7,12 +7,10 @@ Recent public work spans **aviation weather conversion**, **community RAG agents
 
 - Current focus: FastAPI, LangGraph agents, async services, cloud deployment
 - Background: applied mathematics, physics, time-series modeling
-- Open to: freelance, consulting, and mission-driven full-time roles
 
 **Links**
 - [Website](https://josephcmcg.com)
 - [LinkedIn](https://www.linkedin.com/in/joseph-c-mcg/)
-- [Upwork](https://upwork.com/freelancers/josephcmcg)
 - [Buy Me a Coffee](https://buymeacoffee.com/josephcmcg)
 
 ---
