@@ -1,9 +1,8 @@
 # Hi, I'm Joseph McGuire
 
-I'm a **Python backend engineer & applied ML developer** building production systems around
-LLM agents, scientific computing APIs, and high-throughput services.
+I'm an AI engineer. I build LLM agents, scientific computing APIs, and the Python backends they run on.
 
-Recent public work spans **aviation weather conversion**, **community RAG agents**, and **cheminformatics tooling**.
+My public work is in aviation weather, community Q&A, and cheminformatics.
 
 - Current focus: FastAPI, LangGraph agents, async services, cloud deployment
 - Background: applied mathematics, physics, time-series modeling
@@ -14,24 +13,22 @@ Recent public work spans **aviation weather conversion**, **community RAG agents
 
 ---
 
-## Featured Work (public)
+## Public work
 
-### Aviation weather — TAC → IWXXM
+### Aviation weather: TAC to IWXXM
 - **[TAC-to-IWXXM](https://github.com/EMPIRIC2/TAC-to-IWXXM)** (`EMPIRIC2`)  
-  Convert METAR/SPECI TAC messages to WMO IWXXM XML. React + Vite frontend, FastAPI backend,
+  Converts METAR/SPECI TAC messages to WMO IWXXM XML. React + Vite frontend, FastAPI backend,
   in-repo GIFTs conversion library, XSD/Schematron validation, Supabase auth, Docker Compose.
   CI/CD with unit coverage gates and E2E tests.
 
-### Community AI — Vecinita
-- **[vecinita](https://github.com/joseph-c-mcguire/vecinita)**  
-  Bilingual (EN/ES) community Q&A assistant: LangGraph agent with vector search, FAQ routing,
-  and web search; FastAPI embedding + agent services; scraper pipeline into Supabase.
-- **[Vecinitafrontend](https://github.com/joseph-c-mcguire/Vecinitafrontend)**  
-  Accessible React + TypeScript chat UI (language switch, theme, source citations, feedback).
+### Community Q&A: Vecinita
+- **[vecinita](https://github.com/Math-Data-Justice-Collaborative/vecinita)** (`Math-Data-Justice-Collaborative`)  
+  English/Spanish Q&A tool for community services, with source citations and an admin app for managing the documents.
+  FastAPI, pgvector, and React, with open models running on Modal. Stores no personal data.
 
-### Cheminformatics — CogniChem (public packages)
+### Cheminformatics: CogniChem packages
 - **[cognichem-client-python](https://github.com/Cognitive-Chemistry-Labs/cognichem-client-python)**  
-  Official Python SDK for the CogniChem compute API — jobs, molecular inference, utils, usage,
+  Official Python SDK for the CogniChem compute API: jobs, molecular inference, utils, usage,
   and API-key auth. PyPI: `cognichem-client`. App: [app.cognichem.com](https://app.cognichem.com)
 - **[padelpy2](https://github.com/Cognitive-Chemistry-Labs/padelpy2)**  
   RDKit-native Python bridge to PaDEL-Descriptor with pandas DataFrame results and typed
