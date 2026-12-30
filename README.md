@@ -9,7 +9,6 @@ Recent public work spans **aviation weather conversion**, **community RAG agents
 - Background: applied mathematics, physics, time-series modeling
 
 **Links**
-- [Website](https://josephcmcg.com)
 - [LinkedIn](https://www.linkedin.com/in/joseph-c-mcg/)
 - [Buy Me a Coffee](https://buymeacoffee.com/josephcmcg)
 
